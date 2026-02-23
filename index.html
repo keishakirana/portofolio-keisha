@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keisha Kirana | Sky Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sky-system">
+        <div class="stars"></div>
+        <div class="manta-flyer"></div>
+    </div>
+
+    <div class="audio-player">
+        <button id="play-btn"><i class="fas fa-play"></i></button>
+        <audio id="main-audio" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <main class="main-layout">
+        <!-- Sisi Kiri: Profil (Fixed di Laptop) -->
+        <aside class="side-profile">
+            <div class="profile-card">
+                <div class="img-frame">
+                    <img src="IMG_9978.JPG" alt="Keisha">
+                </div>
+                <h1>Keisha Kirana</h1>
+                <p class="school">SMK Negeri 2 Surakarta</p>
+                <div class="social-box">
+                    <a href="https://www.instagram.com/kxessy?igsh=MTF5bXdzMDlic2V5ZQ==" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/keisha-kirana-larasati-09a149383" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Sisi Kanan: Konten (Scrollable) -->
+        <article class="content-area">
+            <section class="info-section">
+                <h2 class="section-title">☁️ Hello!</h2>
+                <div class="glass-content">
+                    <p>Halo! Aku Keisha, siswi kelas 11 jurusan <b>PPLG</b>. Aku penikmat melodi musik dan petualangan di dunia game. Bagiku, coding adalah cara lain untuk bercerita.</p>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2 class="section-title">🎓 Masa Depan</h2>
+                <div class="glass-content dream-box">
+                    <p>Setelah lulus dari SMK, aku ingin melanjutkan perjalanan ke:</p>
+                    <div class="undip-badge">
+                        <i class="fas fa-university"></i>
+                        <span>Universitas Diponegoro - Informatika</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2 class="section-title">🎒 Jejak Pendidikan</h2>
+                <div class="timeline-grid">
+                    <div class="time-card">
+                        <span class="label">SD</span>
+                        <p>SDN 15 Surakarta</p>
+                    </div>
+                    <div class="time-card">
+                        <span class="label">SMP</span>
+                        <p>MTsN 1 Surakarta</p>
+                    </div>
+                    <div class="time-card active">
+                        <span class="label">SMK</span>
+                        <p>SMKN 2 Surakarta</p>
+                    </div>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
